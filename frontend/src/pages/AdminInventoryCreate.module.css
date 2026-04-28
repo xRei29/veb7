@@ -1,0 +1,27 @@
+.page {
+  padding: 40px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.serverError {
+  background: var(--danger-dim);
+  border: 1px solid var(--danger);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  color: var(--danger);
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.formWrap {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+}
+
+@media (max-width: 768px) {
+  .page { padding: 20px 16px; }
+  .formWrap { padding: 20px; }
+}
